@@ -1,0 +1,37 @@
+button,
+.auth_btn,
+.reg_btn,
+.addproduct_btn,
+.categories_btn,
+.products_delete-btn {
+  padding: 10px 18px;
+  border: 1px solid #70c05b;
+  border-radius: 6px;
+  background: transparent;
+  color: #70c05b;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover,
+.auth_btn:hover,
+.reg_btn:hover,
+.addproduct_btn:hover,
+.categories_btn:hover,
+.products_delete-btn:hover {
+  background: #70c05b;
+  color: #fff;
+}
+
+.products_add-link {
+  color: #70c05b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.products_add-link:hover {
+  color: #5aa847;
+  text-decoration: underline;
+}

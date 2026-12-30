@@ -1,0 +1,23 @@
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 14px 24px;
+}
+
+.site-header_nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-header_nav a {
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.site-header_nav a:hover {
+  color: #e63946;
+}

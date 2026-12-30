@@ -1,0 +1,34 @@
+.products_add-link {
+  display: inline-block;
+  margin: 10px 0 20px;
+  color: #e63946;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.products_actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.products_open-link {
+  color: #e63946;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.products_delete-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.products_delete-btn:hover {
+  background: #222;
+}

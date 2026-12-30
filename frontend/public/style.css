@@ -1,0 +1,158 @@
+.card {
+  width: 225px;
+  min-height: 350px;
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  position: relative;
+  transition: 0.2s;
+}
+
+.card:hover {
+    box-shadow: 4px 8px 16px rgba(255, 102, 51, 0.2);
+}
+
+.card__top{
+    flex: 0 0 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.card__label{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    padding: 4px 8px;
+    background-color: #FF6633;
+    border-radius: 4px;
+    color: #FFF;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.card__bottom {
+    flex: 1 0 auto;
+    padding: 10px;
+}
+
+.card__img {
+  display: block;
+  width: 100%;
+  height: 100%; 
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+}
+
+.card__img:hover img {
+    transform: scale(1.1);
+}
+
+.card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  display: block;
+  transition: 0.2s;
+}
+
+.card__prices {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.card__price{
+    width: 50%;
+}
+
+.card__price::after {
+    content: "\20BD";
+    margin-left: 4px;
+}
+
+.card__price--discount {
+    font-weight: 700;
+    font-size: 19px;
+    color: #414141;
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+
+.card__price--discount::before {
+    content: "Со скидкой";
+    font-weight: 400;
+    font-size: 13px;
+    color: #bfbfbf;
+}
+
+.card__price--common {
+    font-weight: 400;
+    font-size: 17px;
+    color: #606060;
+    display: flex;
+    flex-wrap: wrap-reverse;
+    justify-content: flex-end;
+}
+
+.card__price--common::before{
+    content: "Обычная цена";
+    font-weight: 400;
+    font-size: 13px;
+    color: bfbfbf;
+}
+
+.card__title {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.2;
+    color: #414141;
+}
+
+.card__title:hover{
+    color: #FF6633;
+}
+
+.card__btn{
+    display: block;
+    width: 100%;
+    font-weight: 400;
+    font-size: 17px;
+    color: #70c05b;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #70c05b;
+    border-radius: 4px;
+}
+
+.card__btn:hover{
+    background-color: #70c05b;
+    color: #fff;
+}
+
+.cards {
+    padding: 75px 0;
+}
+
+.container{
+    width: 100%;
+    height: auto;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.container__cards {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill, 225px);
+    justify-content: center;
+    justify-items: center;
+    margin: 0 auto;
+    column-gap: 30px;
+    row-gap: 40px;
+}
